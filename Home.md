@@ -2,4 +2,4 @@
 
 ***
 
-[Nos comptes rendus](https://github.com/vpitard/M2L/wiki/Comptes-rendus)
+* [Nos comptes rendus](https://github.com/vpitard/M2L/wiki/Comptes-rendus)

@@ -1,7 +1,3 @@
-### Bienvenue sur le Wiki du Projet M2L !
-
-***
-
 **Comptes rendus des séances :**
 
 * Mardi 19 Janvier :

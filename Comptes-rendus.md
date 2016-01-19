@@ -7,7 +7,8 @@ Nous avons également rédigé une fiche de documentation sur comment refaire la
 Pour finir nous avons commencé à nous organiser au niveau des tâches à réaliser lors des séances futures.
 
  * _Planification de la séance d'aujourd'hui_
-
+   * Pendant cette séance Romain et Vincent vont s’occuper de vérifier les fonctionnalités du site et créer des "issues" pour chaque fonctionnalités manquantes ou incomplètes.
+Dylan et Arthur vont quand à eux faire une fiche comparative des différents SGBDs et vont choisir le meilleur d'entre eux afin de l'installer sur le serveur de base de données.
 
 
 * Mardi 26 Janvier :

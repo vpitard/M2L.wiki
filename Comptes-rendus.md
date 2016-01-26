@@ -13,6 +13,5 @@ Pour finir nous avons commencé à nous organiser au niveau des tâches à réal
 
 * Mardi 26 Janvier :
 
- * _Résumé de la dernière séance_
-
  * _Planification de la séance d'aujourd'hui_
+   * Nous allons terminer ce que nous avons commencé la fois dernière

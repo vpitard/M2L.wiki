@@ -16,7 +16,12 @@ Pour finir nous avons commencé à nous organiser au niveau des tâches à réal
  * _Planification de la séance d'aujourd'hui_
    * Nous allons terminer ce que nous avons commencé la fois dernière fois.
 
-* Mardi 02 Fevrier :
+* Mardi 02 février :
  * _Planification de la séance d'aujourd'hui_
    * Dylou et Arthur vont essayer de résoudre un problème qui les empêchent de communiquer avec la base de donnée depuis le serveur web.
     * Romain et Vincent vont faire la documentation sur l'utilisation de GIT.
+
+* Mardi 23 février : 
+ * _Planification de la séance d'aujourd'hui_
+   * Dylou et Arthur vont essayer de résoudre leur problème.
+    * Romain et Vincent vont finir la doc GIT.
